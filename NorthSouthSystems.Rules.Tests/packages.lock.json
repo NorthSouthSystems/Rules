@@ -265,7 +265,7 @@
           "Nerdbank.MessagePack": "[1.4.104, )",
           "NorthSouthSystems.MessagePackable": "[1.1.39-beta, )",
           "NorthSouthSystems.Text": "[8.0.1, )",
-          "System.Linq.Dynamic.Core": "[1.7.4, )",
+          "System.Linq.Dynamic.Core": "[1.8.0, )",
           "morelinq": "[4.4.0, )"
         }
       },
@@ -339,9 +339,9 @@
       },
       "System.Linq.Dynamic.Core": {
         "type": "CentralTransitive",
-        "requested": "[1.7.4, )",
-        "resolved": "1.7.4",
-        "contentHash": "2VJGKUdPjA59aqv/ehvBS+oVoFQqqsiVZlbcyDmuwypgy96Ss1/b8U13Yufk0TXtzveMWAPQAfnZzH+bs1r7Vw=="
+        "requested": "[1.8.0, )",
+        "resolved": "1.8.0",
+        "contentHash": "N+jkzk02lTC/nJPHwpmwz/6EjJL8SUoUk5yP2C1NGlaT43BaIjArbjO7faV4dSXGppI0Cs3gFmX0YziocwjIiw=="
       }
     }
   }
